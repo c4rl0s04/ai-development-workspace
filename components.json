@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema.json",
+  "style": "base-nova",
+  "rsc": true,
+  "tsx": true,
+  "tailwind": {
+    "config": "",
+    "css": "src/components/design-system/theme/tokens.css",
+    "baseColor": "neutral",
+    "cssVariables": true
+  },
+  "aliases": {
+    "components": "@/components/design-system",
+    "utils": "@/components/design-system/lib/utils",
+    "ui": "@/components/design-system/ui",
+    "lib": "@/components/design-system/lib",
+    "hooks": "@/components/design-system/hooks"
+  },
+  "registries": {
+    "@liqui-design": "https://liqui.design/r/{name}.json"
+  }
+}

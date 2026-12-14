@@ -454,6 +454,20 @@ test('unconfigured deployment builds but fails closed without private content', 
     const response = await fetch(app.origin);
     assert.equal(response.status, 503);
     assert.doesNotMatch(await response.text(), /Your workspace, taking shape/);
+    for (const headers of [new Headers(), new Headers({ RSC: '1' })]) {
+      for (const path of [
+        '/design-lab',
+        '/design-lab/components',
+        '/design-lab/kanban',
+      ]) {
+        const lab = await fetch(`${app.origin}${path}`, { headers });
+        assert.equal(lab.status, 404);
+        assert.doesNotMatch(
+          await lab.text(),
+          /Atlas Workspace|Synthetic data|lab-task-row|One visual language/,
+        );
+      }
+    }
     const login = await fetch(`${app.origin}/login`);
     assert.equal(login.status, 200);
     const html = await login.text();

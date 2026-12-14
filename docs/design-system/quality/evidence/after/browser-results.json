@@ -1,0 +1,122 @@
+{
+  "chromium": {
+    "checks": {
+      "baseline": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 1000,
+        "scrollHeight": 1000,
+        "taskSurface": {
+          "x": 282,
+          "y": 279.1875,
+          "width": 1120,
+          "height": 556,
+          "top": 279.1875,
+          "right": 1402,
+          "bottom": 835.1875,
+          "left": 282
+        },
+        "rowHeight": 58,
+        "metadataSize": "12px"
+      },
+      "searchDoesNotFilterRows": true,
+      "noResults": true,
+      "clearRestoresResults": true,
+      "searchFocus": {
+        "inInspector": true,
+        "active": "Task ATL-23"
+      },
+      "menuDismissed": true,
+      "notice": [
+        "Reference: ATL-23 · Preserve context when opening a task. No task changed."
+      ],
+      "draftRetained": true,
+      "mobileDialogName": "base-ui-_r_9_",
+      "mobileTabs": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "mobileEscapeFocus": true,
+      "overflow": {
+        "320": false,
+        "390": false
+      },
+      "reduced": true
+    },
+    "errors": [],
+    "external": []
+  },
+  "webkit": {
+    "checks": {
+      "baseline": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "height": 1000,
+        "scrollHeight": 1000,
+        "taskSurface": {
+          "x": 282,
+          "y": 279,
+          "width": 1120,
+          "height": 556,
+          "top": 279,
+          "right": 1402,
+          "bottom": 835,
+          "left": 282
+        },
+        "rowHeight": 58,
+        "metadataSize": "12px"
+      },
+      "searchDoesNotFilterRows": true,
+      "noResults": true,
+      "clearRestoresResults": true,
+      "searchFocus": {
+        "inInspector": true,
+        "active": "Task ATL-23"
+      },
+      "menuDismissed": true,
+      "notice": [
+        "Reference: ATL-23 · Preserve context when opening a task. No task changed."
+      ],
+      "draftRetained": true,
+      "mobileDialogName": "base-ui-_r_9_",
+      "mobileTabs": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "mobileEscapeFocus": true,
+      "overflow": {
+        "320": false,
+        "390": false
+      },
+      "reduced": true
+    },
+    "errors": [],
+    "external": []
+  }
+}

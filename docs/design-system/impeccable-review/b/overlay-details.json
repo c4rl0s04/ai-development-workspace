@@ -1,0 +1,104 @@
+[
+  {
+    "path": "/design-lab",
+    "sizes": [
+      {
+        "width": 720,
+        "scroll": 720
+      },
+      {
+        "width": 390,
+        "scroll": 390
+      }
+    ],
+    "overlays": [
+      {
+        "tag": "DIV",
+        "c": "impeccable-overlay impeccable-visible",
+        "text": "tiny body text",
+        "title": ""
+      },
+      {
+        "tag": "DIV",
+        "c": "impeccable-label",
+        "text": "tiny body text",
+        "title": ""
+      },
+      {
+        "tag": "DIV",
+        "c": "impeccable-overlay impeccable-visible",
+        "text": "tiny body text",
+        "title": ""
+      },
+      {
+        "tag": "DIV",
+        "c": "impeccable-label",
+        "text": "tiny body text",
+        "title": ""
+      },
+      {
+        "tag": "DIV",
+        "c": "impeccable-overlay impeccable-visible",
+        "text": "undersized functional text",
+        "title": ""
+      },
+      {
+        "tag": "DIV",
+        "c": "impeccable-label",
+        "text": "undersized functional text",
+        "title": ""
+      }
+    ]
+  },
+  {
+    "path": "/design-lab/kanban",
+    "sizes": [
+      {
+        "width": 720,
+        "scroll": 720
+      },
+      {
+        "width": 390,
+        "scroll": 390
+      }
+    ],
+    "overlays": [
+      {
+        "tag": "DIV",
+        "c": "impeccable-overlay impeccable-visible",
+        "text": "tiny body text",
+        "title": ""
+      },
+      {
+        "tag": "DIV",
+        "c": "impeccable-label",
+        "text": "tiny body text",
+        "title": ""
+      },
+      {
+        "tag": "DIV",
+        "c": "impeccable-overlay impeccable-visible",
+        "text": "tiny body text",
+        "title": ""
+      },
+      {
+        "tag": "DIV",
+        "c": "impeccable-label",
+        "text": "tiny body text",
+        "title": ""
+      },
+      {
+        "tag": "DIV",
+        "c": "impeccable-overlay impeccable-visible",
+        "text": "undersized functional text",
+        "title": ""
+      },
+      {
+        "tag": "DIV",
+        "c": "impeccable-label",
+        "text": "undersized functional text",
+        "title": ""
+      }
+    ]
+  }
+]

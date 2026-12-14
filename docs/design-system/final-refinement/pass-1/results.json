@@ -1,0 +1,676 @@
+{
+  "chromium": {
+    "result": {
+      "board1920": {
+        "closed": [
+          {
+            "x": 247,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 517,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 787,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 1057,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 1327,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 1597,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 1867,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 2137,
+            "y": 289,
+            "w": 256
+          }
+        ],
+        "open": [
+          {
+            "x": 247,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 517,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 787,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 1057,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 247,
+            "y": 476,
+            "w": 256
+          },
+          {
+            "x": 517,
+            "y": 476,
+            "w": 256
+          },
+          {
+            "x": 787,
+            "y": 476,
+            "w": 256
+          },
+          {
+            "x": 1057,
+            "y": 476,
+            "w": 256
+          }
+        ],
+        "scrollBefore": 160,
+        "scrollOpen": 0,
+        "scrollClosed": 0,
+        "returnFocus": true,
+        "keyboardScroll": {
+          "before": 0,
+          "after": 270
+        }
+      },
+      "board1440": {
+        "closed": [
+          {
+            "x": 247,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 517,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 787,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 1057,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 1327,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 1597,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 1867,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 2137,
+            "y": 289,
+            "w": 256
+          }
+        ],
+        "open": [
+          {
+            "x": 247,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 517,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 787,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 1057,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 1327,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 1597,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 1867,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 2137,
+            "y": 289,
+            "w": 256
+          }
+        ],
+        "scrollBefore": 160,
+        "scrollOpen": 160,
+        "scrollClosed": 160,
+        "returnFocus": true,
+        "keyboardScroll": {
+          "before": 160,
+          "after": 430
+        }
+      },
+      "projects390": {
+        "firstTask": 358,
+        "overflow": false,
+        "newTask": {
+          "x": 279.515625,
+          "y": 178,
+          "width": 98.484375,
+          "height": 44,
+          "top": 178,
+          "right": 378,
+          "bottom": 222,
+          "left": 279.515625
+        },
+        "inspector": {
+          "box": {
+            "x": 12,
+            "y": 12,
+            "width": 366,
+            "height": 820,
+            "top": 12,
+            "right": 378,
+            "bottom": 832,
+            "left": 12
+          },
+          "hit": true,
+          "inside": true
+        },
+        "tabContained": true,
+        "returnFocus": true
+      },
+      "projects320": {
+        "firstTask": 372.78125,
+        "overflow": false,
+        "newTask": {
+          "x": 209.515625,
+          "y": 192.78125,
+          "width": 98.484375,
+          "height": 44,
+          "top": 192.78125,
+          "right": 308,
+          "bottom": 236.78125,
+          "left": 209.515625
+        },
+        "inspector": {
+          "box": {
+            "x": 12,
+            "y": 12,
+            "width": 296,
+            "height": 820,
+            "top": 12,
+            "right": 308,
+            "bottom": 832,
+            "left": 12
+          },
+          "hit": true,
+          "inside": true
+        },
+        "tabContained": true,
+        "returnFocus": true
+      },
+      "kanban390": {
+        "firstTask": 516,
+        "overflow": false,
+        "newTask": {
+          "x": 279.515625,
+          "y": 178,
+          "width": 98.484375,
+          "height": 44,
+          "top": 178,
+          "right": 378,
+          "bottom": 222,
+          "left": 279.515625
+        },
+        "attention": {
+          "url": "http://127.0.0.1:3100/design-lab/kanban?project=atlas&filter=attention&stage=Backlog",
+          "lane": "Backlog",
+          "cards": 1
+        },
+        "inspector": {
+          "box": {
+            "x": 12,
+            "y": 12,
+            "width": 366,
+            "height": 820,
+            "top": 12,
+            "right": 378,
+            "bottom": 832,
+            "left": 12
+          },
+          "hit": true,
+          "inside": true
+        },
+        "tabContained": true,
+        "returnFocus": true
+      },
+      "kanban320": {
+        "firstTask": 530.78125,
+        "overflow": false,
+        "newTask": {
+          "x": 209.515625,
+          "y": 192.78125,
+          "width": 98.484375,
+          "height": 44,
+          "top": 192.78125,
+          "right": 308,
+          "bottom": 236.78125,
+          "left": 209.515625
+        },
+        "attention": {
+          "url": "http://127.0.0.1:3100/design-lab/kanban?project=atlas&filter=attention&stage=Backlog",
+          "lane": "Backlog",
+          "cards": 1
+        },
+        "inspector": {
+          "box": {
+            "x": 12,
+            "y": 12,
+            "width": 296,
+            "height": 820,
+            "top": 12,
+            "right": 308,
+            "bottom": 832,
+            "left": 12
+          },
+          "hit": true,
+          "inside": true
+        },
+        "tabContained": true,
+        "returnFocus": true
+      },
+      "navigation": {
+        "boardURL": "http://127.0.0.1:3100/design-lab/kanban?project=orbit&filter=attention&stage=Review",
+        "reloadURL": "http://127.0.0.1:3100/design-lab/kanban?project=orbit&filter=attention&stage=Review",
+        "listURL": "http://127.0.0.1:3100/design-lab?project=orbit&filter=attention&stage=Review",
+        "backURL": "http://127.0.0.1:3100/design-lab/kanban?project=orbit&filter=attention&stage=Review"
+      },
+      "searchArrow": true,
+      "searchFocus": true,
+      "popover": true,
+      "draftRetained": true,
+      "reduced": {
+        "matches": true,
+        "nonzero": 2
+      }
+    },
+    "errors": []
+  },
+  "webkit": {
+    "result": {
+      "board1920": {
+        "closed": [
+          {
+            "x": 247,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 517,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 787,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 1057,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 1327,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 1597,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 1867,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 2137,
+            "y": 289,
+            "w": 256
+          }
+        ],
+        "open": [
+          {
+            "x": 247,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 517,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 787,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 1057,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 247,
+            "y": 476,
+            "w": 256
+          },
+          {
+            "x": 517,
+            "y": 476,
+            "w": 256
+          },
+          {
+            "x": 787,
+            "y": 476,
+            "w": 256
+          },
+          {
+            "x": 1057,
+            "y": 476,
+            "w": 256
+          }
+        ],
+        "scrollBefore": 160,
+        "scrollOpen": 0,
+        "scrollClosed": 0,
+        "returnFocus": true,
+        "keyboardScroll": {
+          "before": 0,
+          "after": 270
+        }
+      },
+      "board1440": {
+        "closed": [
+          {
+            "x": 247,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 517,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 787,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 1057,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 1327,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 1597,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 1867,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 2137,
+            "y": 289,
+            "w": 256
+          }
+        ],
+        "open": [
+          {
+            "x": 247,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 517,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 787,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 1057,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 1327,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 1597,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 1867,
+            "y": 289,
+            "w": 256
+          },
+          {
+            "x": 2137,
+            "y": 289,
+            "w": 256
+          }
+        ],
+        "scrollBefore": 160,
+        "scrollOpen": 160,
+        "scrollClosed": 160,
+        "returnFocus": true,
+        "keyboardScroll": {
+          "before": 160,
+          "after": 430
+        }
+      },
+      "projects390": {
+        "firstTask": 358,
+        "overflow": false,
+        "newTask": {
+          "x": 279.515625,
+          "y": 178,
+          "width": 98.484375,
+          "height": 44,
+          "top": 178,
+          "right": 378,
+          "bottom": 222,
+          "left": 279.515625
+        },
+        "inspector": {
+          "box": {
+            "x": 12,
+            "y": 12,
+            "width": 366,
+            "height": 820,
+            "top": 12,
+            "right": 378,
+            "bottom": 832,
+            "left": 12
+          },
+          "hit": true,
+          "inside": true
+        },
+        "tabContained": true,
+        "returnFocus": true
+      },
+      "projects320": {
+        "firstTask": 371,
+        "overflow": false,
+        "newTask": {
+          "x": 209.515625,
+          "y": 191,
+          "width": 98.484375,
+          "height": 44,
+          "top": 191,
+          "right": 308,
+          "bottom": 235,
+          "left": 209.515625
+        },
+        "inspector": {
+          "box": {
+            "x": 12,
+            "y": 12,
+            "width": 296,
+            "height": 820,
+            "top": 12,
+            "right": 308,
+            "bottom": 832,
+            "left": 12
+          },
+          "hit": true,
+          "inside": true
+        },
+        "tabContained": true,
+        "returnFocus": true
+      },
+      "kanban390": {
+        "firstTask": 516,
+        "overflow": false,
+        "newTask": {
+          "x": 279.515625,
+          "y": 178,
+          "width": 98.484375,
+          "height": 44,
+          "top": 178,
+          "right": 378,
+          "bottom": 222,
+          "left": 279.515625
+        },
+        "attention": {
+          "url": "http://127.0.0.1:3100/design-lab/kanban?project=atlas&filter=attention&stage=Backlog",
+          "lane": "Backlog",
+          "cards": 1
+        },
+        "inspector": {
+          "box": {
+            "x": 12,
+            "y": 12,
+            "width": 366,
+            "height": 820,
+            "top": 12,
+            "right": 378,
+            "bottom": 832,
+            "left": 12
+          },
+          "hit": true,
+          "inside": true
+        },
+        "tabContained": true,
+        "returnFocus": true
+      },
+      "kanban320": {
+        "firstTask": 529,
+        "overflow": false,
+        "newTask": {
+          "x": 209.515625,
+          "y": 191,
+          "width": 98.484375,
+          "height": 44,
+          "top": 191,
+          "right": 308,
+          "bottom": 235,
+          "left": 209.515625
+        },
+        "attention": {
+          "url": "http://127.0.0.1:3100/design-lab/kanban?project=atlas&filter=attention&stage=Backlog",
+          "lane": "Pending review",
+          "cards": 1
+        },
+        "inspector": {
+          "box": {
+            "x": 12,
+            "y": 12,
+            "width": 296,
+            "height": 820,
+            "top": 12,
+            "right": 308,
+            "bottom": 832,
+            "left": 12
+          },
+          "hit": true,
+          "inside": true
+        },
+        "tabContained": true,
+        "returnFocus": true
+      },
+      "navigation": {
+        "boardURL": "http://127.0.0.1:3100/design-lab/kanban?project=orbit&filter=attention&stage=Review",
+        "reloadURL": "http://127.0.0.1:3100/design-lab/kanban?project=orbit&filter=attention&stage=Review",
+        "listURL": "http://127.0.0.1:3100/design-lab?project=orbit&filter=attention&stage=Review",
+        "backURL": "http://127.0.0.1:3100/design-lab/kanban?project=orbit&filter=attention&stage=Review"
+      },
+      "searchArrow": true,
+      "searchFocus": true,
+      "popover": true,
+      "draftRetained": true,
+      "reduced": {
+        "matches": true,
+        "nonzero": 2
+      }
+    },
+    "errors": []
+  }
+}

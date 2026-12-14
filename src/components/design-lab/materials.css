@@ -1,0 +1,61 @@
+/* Demo composition only; shared styles/tokens live in design-system. */
+@import "../design-system/theme/tokens.css";
+@import "../design-system/theme/components.css";
+@import "../design-system/compositions/workspace.css";
+@import "../design-system/compositions/workflow.css";
+@import "../design-system/compositions/refinement.css";
+
+.lab-scene {
+  min-height: 100dvh;
+  background: var(--ws-background);
+  position: relative;
+  padding: 48px 38px 32px;
+}
+.lab-backdrop {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 0 0, #303b4c 0, transparent 52%),
+    linear-gradient(125deg, #2b3340 0, #1c232d 44%, #10141b 75%);
+}
+/* Three stationary architectural ribbons, behind the controls, reveal refraction. */
+.lab-backdrop div {
+  position: absolute;
+  width: 130%;
+  height: 150px;
+  transform: rotate(-32deg);
+  border-radius: 100%;
+  background: linear-gradient(180deg, #bdcde325, #71849e20 18%, #10172200 85%);
+  box-shadow:
+    inset 0 1px #d9e6f51f,
+    0 -24px 75px #03071152;
+}
+.lab-backdrop div:nth-child(1) {
+  left: -52%;
+  top: 25%;
+}
+.lab-backdrop div:nth-child(2) {
+  left: -28%;
+  top: 45%;
+  height: 250px;
+  opacity: 0.55;
+}
+.lab-backdrop div:nth-child(3) {
+  left: 5%;
+  top: 85%;
+  opacity: 0.35;
+}
+
+/* Demo environment owns its responsive padding after shared composition CSS. */
+@media (max-width: 1200px) {
+  .lab-scene {
+    padding: 22px;
+  }
+}
+@media (max-width: 650px) {
+  .lab-scene {
+    padding: 12px;
+  }
+}

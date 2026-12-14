@@ -1,0 +1,419 @@
+{
+  "browser": "headless Chromium, disposable context",
+  "pages": [
+    {
+      "route": "/design-lab",
+      "initial": {
+        "title": "Liquid Glass · Local design lab · AI Development Workspace",
+        "overflow": false,
+        "headings": [
+          {
+            "text": "Atlas Workspace",
+            "font": "-apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+            "size": "26px",
+            "weight": "600"
+          }
+        ],
+        "nav": [
+          {
+            "text": "Workflow board",
+            "current": null,
+            "data-state": null
+          },
+          {
+            "text": "Project tasks8",
+            "current": null,
+            "data-state": null
+          },
+          {
+            "text": "Needs attention2",
+            "current": null,
+            "data-state": null
+          }
+        ],
+        "motion": [
+          {
+            "c": "liqui-glass liqui-glass--clear  group inline-flex min-w-45 cursor-default select-none outline-none transition-shadow duration-150 focus-visible:shadow-[0_0_0_3px_color-mix(in_srgb,var(--lq-accent)_35%,transparent)] data-[disabled]:cursor-not-allowed data-[disabled]:opacity-50 lab-switch",
+            "t": "0.15s",
+            "a": "0s"
+          },
+          {
+            "c": "flex-none text-[var(--lq-text-dim)] transition-transform duration-150",
+            "t": "0.15s",
+            "a": "0s"
+          },
+          {
+            "c": "ws-lab-route",
+            "t": "0.12s",
+            "a": "0s"
+          },
+          {
+            "c": "ws-sidebar-item is-active",
+            "t": "0.12s, 0.12s, 0.12s",
+            "a": "0s"
+          },
+          {
+            "c": "ws-sidebar-item",
+            "t": "0.12s, 0.12s, 0.12s",
+            "a": "0s"
+          },
+          {
+            "c": "inline-flex cursor-default select-none items-center justify-center border-none font-semibold whitespace-nowrap text-white outline-none transition-[background-color,transform] duration-150 data-[pressed]:scale-[0.97] active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-[3px] data-[disabled]:cursor-not-allowed data-[disabled]:opacity-50 bg-[var(--lq-accent)] hover:not-data-disabled:bg-[color-mix(in_srgb,white_14%,var(--lq-accent))] focus-visible:outline-[color-mix(in_srgb,var(--lq-accent)_70%,transparent)] gap-1.5 px-3 py-1.5 text-xs leading-tight lab-primary-action",
+            "t": "0.15s",
+            "a": "0s"
+          },
+          {
+            "c": "lab-tool lab-search-trigger",
+            "t": "0.12s, 0.12s, 0.12s",
+            "a": "0s"
+          },
+          {
+            "c": "lab-tool",
+            "t": "0.12s, 0.12s, 0.12s",
+            "a": "0s"
+          },
+          {
+            "c": "lab-task-row",
+            "t": "0.12s, 0.12s, 0.12s",
+            "a": "0s"
+          },
+          {
+            "c": "lab-task-row",
+            "t": "0.12s, 0.12s, 0.12s",
+            "a": "0s"
+          },
+          {
+            "c": "lab-task-row",
+            "t": "0.12s, 0.12s, 0.12s",
+            "a": "0s"
+          },
+          {
+            "c": "lab-task-row",
+            "t": "0.12s, 0.12s, 0.12s",
+            "a": "0s"
+          },
+          {
+            "c": "lab-task-row",
+            "t": "0.12s, 0.12s, 0.12s",
+            "a": "0s"
+          },
+          {
+            "c": "lab-task-row",
+            "t": "0.12s, 0.12s, 0.12s",
+            "a": "0s"
+          },
+          {
+            "c": "lab-task-row",
+            "t": "0.12s, 0.12s, 0.12s",
+            "a": "0s"
+          }
+        ]
+      },
+      "mutation": true,
+      "injection": true,
+      "detectorLogs": [
+        "%c[impeccable] 3 anti-patterns found color: oklch(84% 0.19 80.46); font-weight: bold"
+      ],
+      "reducedMotion": [
+        {
+          "c": "impeccable-overlay impeccable-visible",
+          "t": "0.15s, 0.15s",
+          "a": "0.4s"
+        },
+        {
+          "c": "impeccable-overlay impeccable-visible",
+          "t": "0.15s, 0.15s",
+          "a": "0.4s"
+        },
+        {
+          "c": "impeccable-overlay impeccable-visible",
+          "t": "0.15s, 0.15s",
+          "a": "0.4s"
+        }
+      ],
+      "zoomEquivalent": {
+        "w": 720,
+        "scroll": 751,
+        "overflow": true
+      },
+      "mobile": {
+        "w": 390,
+        "scroll": 426,
+        "smallTargets": [
+          {
+            "text": "Skip to tasks",
+            "aria": null,
+            "width": 97,
+            "height": 40
+          },
+          {
+            "text": "",
+            "aria": null,
+            "width": 1,
+            "height": 1
+          },
+          {
+            "text": "Component library ",
+            "aria": null,
+            "width": 133,
+            "height": 27
+          },
+          {
+            "text": "New task",
+            "aria": null,
+            "width": 98,
+            "height": 27
+          },
+          {
+            "text": "Search⌘ K",
+            "aria": "Search tasks",
+            "width": 36,
+            "height": 36
+          },
+          {
+            "text": "",
+            "aria": "Material and display settings",
+            "width": 36,
+            "height": 36
+          }
+        ]
+      },
+      "focus": {
+        "text": "Skip to tasks",
+        "outline": "rgb(183, 210, 255) solid 2px",
+        "shadow": "none"
+      }
+    },
+    {
+      "route": "/design-lab/kanban",
+      "initial": {
+        "title": "Workflow · Local design lab · AI Development Workspace",
+        "overflow": false,
+        "headings": [
+          {
+            "text": "Atlas Workspace",
+            "font": "-apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+            "size": "26px",
+            "weight": "600"
+          },
+          {
+            "text": "Backlog",
+            "font": "-apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+            "size": "12px",
+            "weight": "500"
+          },
+          {
+            "text": "Specification",
+            "font": "-apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+            "size": "12px",
+            "weight": "500"
+          },
+          {
+            "text": "Pending review",
+            "font": "-apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+            "size": "12px",
+            "weight": "500"
+          },
+          {
+            "text": "Ready",
+            "font": "-apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+            "size": "12px",
+            "weight": "500"
+          },
+          {
+            "text": "In progress",
+            "font": "-apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+            "size": "12px",
+            "weight": "500"
+          },
+          {
+            "text": "Review",
+            "font": "-apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+            "size": "12px",
+            "weight": "500"
+          },
+          {
+            "text": "Done",
+            "font": "-apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+            "size": "12px",
+            "weight": "500"
+          },
+          {
+            "text": "On Hold",
+            "font": "-apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+            "size": "12px",
+            "weight": "500"
+          }
+        ],
+        "nav": [
+          {
+            "text": "Project list",
+            "current": null,
+            "data-state": null
+          },
+          {
+            "text": "All stages8",
+            "current": null,
+            "data-state": null
+          },
+          {
+            "text": "Needs attention2",
+            "current": null,
+            "data-state": null
+          }
+        ],
+        "motion": [
+          {
+            "c": "liqui-glass liqui-glass--clear  group inline-flex min-w-45 cursor-default select-none outline-none transition-shadow duration-150 focus-visible:shadow-[0_0_0_3px_color-mix(in_srgb,var(--lq-accent)_35%,transparent)] data-[disabled]:cursor-not-allowed data-[disabled]:opacity-50 lab-switch",
+            "t": "0.15s",
+            "a": "0s"
+          },
+          {
+            "c": "flex-none text-[var(--lq-text-dim)] transition-transform duration-150",
+            "t": "0.15s",
+            "a": "0s"
+          },
+          {
+            "c": "ws-lab-route",
+            "t": "0.12s",
+            "a": "0s"
+          },
+          {
+            "c": "ws-sidebar-item is-active",
+            "t": "0.12s, 0.12s, 0.12s",
+            "a": "0s"
+          },
+          {
+            "c": "ws-sidebar-item",
+            "t": "0.12s, 0.12s, 0.12s",
+            "a": "0s"
+          },
+          {
+            "c": "inline-flex cursor-default select-none items-center justify-center border-none font-semibold whitespace-nowrap text-white outline-none transition-[background-color,transform] duration-150 data-[pressed]:scale-[0.97] active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-[3px] data-[disabled]:cursor-not-allowed data-[disabled]:opacity-50 bg-[var(--lq-accent)] hover:not-data-disabled:bg-[color-mix(in_srgb,white_14%,var(--lq-accent))] focus-visible:outline-[color-mix(in_srgb,var(--lq-accent)_70%,transparent)] gap-1.5 px-3 py-1.5 text-xs leading-tight lab-primary-action",
+            "t": "0.15s",
+            "a": "0s"
+          },
+          {
+            "c": "lab-tool lab-search-trigger",
+            "t": "0.12s, 0.12s, 0.12s",
+            "a": "0s"
+          },
+          {
+            "c": "lab-tool",
+            "t": "0.12s, 0.12s, 0.12s",
+            "a": "0s"
+          },
+          {
+            "c": "ws-task-card",
+            "t": "0.12s, 0.12s",
+            "a": "0s"
+          },
+          {
+            "c": "ws-task-card",
+            "t": "0.12s, 0.12s",
+            "a": "0s"
+          },
+          {
+            "c": "ws-task-card",
+            "t": "0.12s, 0.12s",
+            "a": "0s"
+          },
+          {
+            "c": "ws-task-card",
+            "t": "0.12s, 0.12s",
+            "a": "0s"
+          },
+          {
+            "c": "ws-task-card",
+            "t": "0.12s, 0.12s",
+            "a": "0s"
+          },
+          {
+            "c": "ws-task-card",
+            "t": "0.12s, 0.12s",
+            "a": "0s"
+          },
+          {
+            "c": "ws-task-card",
+            "t": "0.12s, 0.12s",
+            "a": "0s"
+          }
+        ]
+      },
+      "mutation": true,
+      "injection": true,
+      "detectorLogs": [
+        "%c[impeccable] 3 anti-patterns found color: oklch(84% 0.19 80.46); font-weight: bold"
+      ],
+      "reducedMotion": [
+        {
+          "c": "impeccable-overlay impeccable-visible",
+          "t": "0.15s, 0.15s",
+          "a": "0.4s"
+        },
+        {
+          "c": "impeccable-overlay impeccable-visible",
+          "t": "0.15s, 0.15s",
+          "a": "0.4s"
+        },
+        {
+          "c": "impeccable-overlay impeccable-visible",
+          "t": "0.15s, 0.15s",
+          "a": "0.4s"
+        }
+      ],
+      "zoomEquivalent": {
+        "w": 720,
+        "scroll": 751,
+        "overflow": true
+      },
+      "mobile": {
+        "w": 390,
+        "scroll": 426,
+        "smallTargets": [
+          {
+            "text": "Skip to tasks",
+            "aria": null,
+            "width": 97,
+            "height": 40
+          },
+          {
+            "text": "",
+            "aria": null,
+            "width": 1,
+            "height": 1
+          },
+          {
+            "text": "Component library ",
+            "aria": null,
+            "width": 133,
+            "height": 27
+          },
+          {
+            "text": "New task",
+            "aria": null,
+            "width": 98,
+            "height": 27
+          },
+          {
+            "text": "Search⌘ K",
+            "aria": "Search tasks",
+            "width": 36,
+            "height": 36
+          },
+          {
+            "text": "",
+            "aria": "Material and display settings",
+            "width": 36,
+            "height": 36
+          }
+        ]
+      },
+      "focus": {
+        "text": "Skip to tasks",
+        "outline": "rgb(183, 210, 255) solid 2px",
+        "shadow": "none"
+      }
+    }
+  ]
+}

@@ -25,3 +25,13 @@ Keyboard-accessible navigation, visible focus, meaningful headings, adequate con
 ## Open visual decisions
 
 No brand assets or visual system supplied. The initial shell uses a restrained workspace design; final branding remains open.
+
+## Experimental design-lab scope
+
+On `spike/m1-liquid-glass-ui`, `/design-lab`, `/design-lab/kanban` and
+`/design-lab/components` are local-only synthetic UI surfaces. They explore
+Projects and future workflow presentation, not new production capabilities.
+Their current graphite Liquid Glass direction and source-of-truth boundaries
+are documented in [the scoped design system](docs/design-system/README.md).
+The earlier foundation/milestone text above is historical context of this spike;
+use the current technical specification and actual services for production truth.

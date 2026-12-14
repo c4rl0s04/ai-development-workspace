@@ -1,0 +1,24 @@
+{
+  "chromium": {
+    "url": "http://127.0.0.1:3100/design-lab/kanban?project=orbit&filter=attention&stage=Review",
+    "stage": "Review",
+    "cards": 1,
+    "dialogCloseTarget": {
+      "width": 44,
+      "height": 44
+    },
+    "reducedMotionDialogNonzero": 0,
+    "overflow": false
+  },
+  "webkit": {
+    "url": "http://127.0.0.1:3100/design-lab/kanban?project=orbit&filter=attention&stage=Review",
+    "stage": "Review",
+    "cards": 1,
+    "dialogCloseTarget": {
+      "width": 44,
+      "height": 44
+    },
+    "reducedMotionDialogNonzero": 0,
+    "overflow": false
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "chromium": {
+    "results": {
+      "projects": {
+        "geometry": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "height": 1000,
+          "scrollHeight": 1000
+        },
+        "desktopInspector": true,
+        "desktopEscape": true,
+        "searchArrow": true,
+        "searchFocus": true,
+        "popover": true,
+        "draftRetained": true,
+        "overflow": {
+          "320": false,
+          "390": false
+        },
+        "mobileInspector": {
+          "box": {
+            "x": 12,
+            "y": 12,
+            "width": 366,
+            "height": 820,
+            "top": 12,
+            "right": 378,
+            "bottom": 832,
+            "left": 12
+          },
+          "hit": true,
+          "inside": true
+        },
+        "tabContained": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "mobileReturn": true,
+        "reduced": true
+      },
+      "kanban": {
+        "geometry": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "height": 1000,
+          "scrollHeight": 1000
+        },
+        "desktopInspector": true,
+        "desktopEscape": true,
+        "searchArrow": true,
+        "searchFocus": true,
+        "popover": true,
+        "draftRetained": true,
+        "overflow": {
+          "320": false,
+          "390": false
+        },
+        "lane": "On Hold",
+        "mobileInspector": {
+          "box": {
+            "x": 12,
+            "y": 12,
+            "width": 366,
+            "height": 820,
+            "top": 12,
+            "right": 378,
+            "bottom": 832,
+            "left": 12
+          },
+          "hit": true,
+          "inside": true
+        },
+        "tabContained": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "mobileReturn": true,
+        "reduced": true
+      }
+    },
+    "errors": [],
+    "external": []
+  },
+  "webkit": {
+    "results": {
+      "projects": {
+        "geometry": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "height": 1000,
+          "scrollHeight": 1000
+        },
+        "desktopInspector": true,
+        "desktopEscape": true,
+        "searchArrow": true,
+        "searchFocus": true,
+        "popover": true,
+        "draftRetained": true,
+        "overflow": {
+          "320": false,
+          "390": false
+        },
+        "mobileInspector": {
+          "box": {
+            "x": 12,
+            "y": 12,
+            "width": 366,
+            "height": 820,
+            "top": 12,
+            "right": 378,
+            "bottom": 832,
+            "left": 12
+          },
+          "hit": true,
+          "inside": true
+        },
+        "tabContained": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "mobileReturn": true,
+        "reduced": true
+      },
+      "kanban": {
+        "geometry": {
+          "width": 1440,
+          "scrollWidth": 1440,
+          "height": 1000,
+          "scrollHeight": 1000
+        },
+        "desktopInspector": true,
+        "desktopEscape": true,
+        "searchArrow": true,
+        "searchFocus": true,
+        "popover": true,
+        "draftRetained": true,
+        "overflow": {
+          "320": false,
+          "390": false
+        },
+        "lane": "On Hold",
+        "mobileInspector": {
+          "box": {
+            "x": 12,
+            "y": 12,
+            "width": 366,
+            "height": 820,
+            "top": 12,
+            "right": 378,
+            "bottom": 832,
+            "left": 12
+          },
+          "hit": true,
+          "inside": true
+        },
+        "tabContained": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "mobileReturn": true,
+        "reduced": true
+      }
+    },
+    "errors": [],
+    "external": []
+  }
+}

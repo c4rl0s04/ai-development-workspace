@@ -1,0 +1,98 @@
+[
+  {
+    "name": "button",
+    "url": "https://liqui.design/r/button.json",
+    "sourcePath": "registry/liqui/ui/button.tsx",
+    "sourceSha256": "7e7488e33e4b50dfa217f39cc2626a4f72021eeb5f4055c1c5bb10ad27897317",
+    "license": "MIT / Copyright (c) 2026 Fan Li",
+    "localPath": "src/components/design-system/ui/button.tsx"
+  },
+  {
+    "name": "select",
+    "url": "https://liqui.design/r/select.json",
+    "sourcePath": "registry/liqui/ui/select.tsx",
+    "sourceSha256": "2bba5ad2c8ca62fdc4a950669d7d239008ba8121e7029c12f44b698458940237",
+    "license": "MIT / Copyright (c) 2026 Fan Li",
+    "localPath": "src/components/design-system/ui/select.tsx"
+  },
+  {
+    "name": "dialog",
+    "url": "https://liqui.design/r/dialog.json",
+    "sourcePath": "registry/liqui/ui/dialog.tsx",
+    "sourceSha256": "ba1e12808e1dea6f4f21ef5f2e14de701c61d63bd42714de3419d75586732812",
+    "license": "MIT / Copyright (c) 2026 Fan Li",
+    "localPath": "src/components/design-system/ui/dialog.tsx"
+  },
+  {
+    "name": "popover",
+    "url": "https://liqui.design/r/popover.json",
+    "sourcePath": "registry/liqui/ui/popover.tsx",
+    "sourceSha256": "1d32fe6662df28eb93d33f4e2f0e49a1f064a83d5438e9774c039042b881e4c9",
+    "license": "MIT / Copyright (c) 2026 Fan Li",
+    "localPath": "src/components/design-system/ui/popover.tsx"
+  },
+  {
+    "name": "checkbox",
+    "url": "https://liqui.design/r/checkbox.json",
+    "sourcePath": "registry/liqui/ui/checkbox.tsx",
+    "sourceSha256": "ee23e37555a6f1f20be18cfdf1ef9baba54a95f8192f34676914f7e73b821110",
+    "license": "MIT / Copyright (c) 2026 Fan Li",
+    "localPath": "src/components/design-system/ui/checkbox.tsx"
+  },
+  {
+    "name": "input",
+    "url": "https://liqui.design/r/input.json",
+    "sourcePath": "registry/liqui/ui/input.tsx",
+    "sourceSha256": "efac7c4027b85da20ee1674e54b785e79c791821554a8dbf7dfa7f0c922c958c",
+    "license": "MIT / Copyright (c) 2026 Fan Li",
+    "localPath": "src/components/design-system/ui/input.tsx"
+  },
+  {
+    "name": "tabs",
+    "url": "https://liqui.design/r/tabs.json",
+    "sourcePath": "registry/liqui/ui/tabs.tsx",
+    "sourceSha256": "34e9f3a84840c15cfcf9d275fa844e6a188f81e20e02625adffb36278a01f9a8",
+    "license": "MIT / Copyright (c) 2026 Fan Li",
+    "localPath": "src/components/design-system/ui/tabs.tsx"
+  },
+  {
+    "name": "menu",
+    "url": "https://liqui.design/r/menu.json",
+    "sourcePath": "registry/liqui/ui/menu.tsx",
+    "sourceSha256": "f2468e8b4651aef9c09ed2b49cbe20edec7b25aeafb1c0d220ca4d29728042e4",
+    "license": "MIT / Copyright (c) 2026 Fan Li",
+    "localPath": "src/components/design-system/ui/menu.tsx"
+  },
+  {
+    "name": "context-menu",
+    "url": "https://liqui.design/r/context-menu.json",
+    "sourcePath": "registry/liqui/ui/context-menu.tsx",
+    "sourceSha256": "ec3af3b1e84cff680095f2e54299155bde92e88d35a539c96e8e2a300d8fcfbf",
+    "license": "MIT / Copyright (c) 2026 Fan Li",
+    "localPath": "src/components/design-system/ui/context-menu.tsx"
+  },
+  {
+    "name": "tooltip",
+    "url": "https://liqui.design/r/tooltip.json",
+    "sourcePath": "registry/liqui/ui/tooltip.tsx",
+    "sourceSha256": "e488bc788230643c3095e89741e0652a3ab62523dc377836ed33fe9c43f54460",
+    "license": "MIT / Copyright (c) 2026 Fan Li",
+    "localPath": "src/components/design-system/ui/tooltip.tsx"
+  },
+  {
+    "name": "toast",
+    "url": "https://liqui.design/r/toast.json",
+    "sourcePath": "registry/liqui/ui/toast.tsx",
+    "sourceSha256": "dc7ef84ca272076683a0876ab3dae9eb47f23b94ca614a52fae433b7f0ad730a",
+    "license": "MIT / Copyright (c) 2026 Fan Li",
+    "localPath": "src/components/design-system/ui/toast.tsx"
+  },
+  {
+    "name": "alert-dialog",
+    "url": "https://liqui.design/r/alert-dialog.json",
+    "sourcePath": "registry/liqui/ui/alert-dialog.tsx",
+    "sourceSha256": "9d25f9d152aefb8d2fce99e2caaff78ccdb4e0172b7350fdbcba6877fb88c5cb",
+    "license": "MIT / Copyright (c) 2026 Fan Li",
+    "localPath": "src/components/design-system/ui/alert-dialog.tsx"
+  }
+]
